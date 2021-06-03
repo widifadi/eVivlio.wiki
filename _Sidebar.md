@@ -22,7 +22,7 @@
 * [Book Reviews](http://localhost/eVivlio/public/book_details.php?bookid=4#reviews)
 
 
-### [My Page]https://localhost/eVivlio/public/my_page.php)
+### [My Page](https://localhost/eVivlio/public/my_page.php)
 * [Personal Details](https://localhost/eVivlio/public/my_page.php#personal_details)
 * [Check out](http://localhost/eVivlio/public/check_out.php)
 * [Payment process](http://localhost/eVivlio/public/payment_process.php)
