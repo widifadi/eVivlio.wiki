@@ -1,6 +1,5 @@
 <a href="https://localhost/eVivlio/public/index.php">
-     <img alt="eVivilo" src="https://github.com/widifadi/eVivlio/blob/develop/assets/img/wiki/olia-gozha-J4kK8b9Fgj8-unsplash.jpg"
-      width="100"height="100"></a>
+     <img alt="eVivilo" src="https://github.com/widifadi/eVivlio/blob/develop/assets/img/wiki/adli-wahid-lPX7ajvDA14-unsplash.jpg"></a>
 
 ### [Book Categories](https://localhost/eVivlio/public/catalog.php?p=all_books)
 * [Business](https://localhost/eVivlio/public/catalog.php?p=Business)
