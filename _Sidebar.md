@@ -23,7 +23,7 @@
 * [order confirmation](http://localhost/eVivlio/public/order_confirmation.php)
 
 
-### Help & Community
+### [Help & Community](https://github.com/widifadi/eVivlio/wiki/Help-&-Community)
 * [About us](https://localhost/eVivlio/public/about.php)
 * [Contact us](https://localhost/eVivlio/public/contact.php)
 * [FAQ](https://localhost/eVivlio/public/contact.php#faq)
