@@ -16,7 +16,7 @@
 * [Philosophy](https://localhost/eVivlio/public/catalog.php?p=Philosophy)
 
 
-### Order & Payment
+### [Order & Payment](https://github.com/widifadi/eVivlio/wiki/Order-&-Payment)
 * [Cart](http://localhost/eVivlio/public/cart.php)
 * [Check out](http://localhost/eVivlio/public/check_out.php)
 * [Payment process](http://localhost/eVivlio/public/payment_process.php)
