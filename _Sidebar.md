@@ -14,3 +14,12 @@
 * [Science Fiction)](https://localhost/eVivlio/public/catalog.php?p=Science%20Fiction)
 * [Science & Technology](https://localhost/eVivlio/public/catalog.php?p=Science%20and%20Technology)
 * [Philosophy](https://localhost/eVivlio/public/catalog.php?p=Philosophy)
+
+### Help & Community
+* [About us](https://localhost/eVivlio/public/about.php)
+* [Contact us](https://localhost/eVivlio/public/contact.php)
+* [FAQ](https://localhost/eVivlio/public/contact.php#faq)
+* [Feedback](https://localhost/eVivlio/public/contact.php#feedback)
+
+
+
