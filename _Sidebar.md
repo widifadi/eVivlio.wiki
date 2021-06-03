@@ -1,6 +1,6 @@
 <a href="https://localhost/eVivlio/public/index.php">
-         <img alt="Literature" src="https://unsplash.com/photos/GX8KBbVmC6c"
-         width="50" height="50"></a>
+     <img alt="eVivilo" src="https://unsplash.com/photos/2zDw14yCYqk"
+      width="150"height="150"></a>
 
 ### [Book Categories](https://localhost/eVivlio/public/catalog.php?p=all_books)
 * [Business](https://localhost/eVivlio/public/catalog.php?p=Business)
