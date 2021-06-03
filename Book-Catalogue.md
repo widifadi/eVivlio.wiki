@@ -1,4 +1,5 @@
-<img src="LINK....................." alt="eVivlio" />
+<a href="http://localhost/eVivlio/public/catalog.php?p=all_books">
+     <img alt="eVivilo" src="https://github.com/widifadi/eVivlio/blob/develop/assets/img/wiki/book%20catalogue.png"></a>
 
 ### [Book Categories](https://localhost/eVivlio/public/catalog.php?p=all_books)
 <table>
