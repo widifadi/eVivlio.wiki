@@ -1,6 +1,5 @@
-(https://github.com/widifadi/eVivlio/blob/develop/assets/img/wiki/Architect.png?raw=true)
-
-
+<a href="https://localhost/eVivlio/public/index.php">
+     <img alt="eVivilo" src="https://github.com/widifadi/eVivlio/blob/develop/assets/img/wiki/Architect.png?raw=true"></a>
 
 Welcome to the eVivlio wiki! 
 
