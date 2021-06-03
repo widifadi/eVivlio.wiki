@@ -15,6 +15,14 @@
 * [Science & Technology](https://localhost/eVivlio/public/catalog.php?p=Science%20and%20Technology)
 * [Philosophy](https://localhost/eVivlio/public/catalog.php?p=Philosophy)
 
+
+### Order & Payment
+* [Cart](http://localhost/eVivlio/public/cart.php)
+* [Check out](http://localhost/eVivlio/public/check_out.php)
+* [Payment process](http://localhost/eVivlio/public/payment_process.php)
+* [order confirmation](http://localhost/eVivlio/public/order_confirmation.php)
+
+
 ### Help & Community
 * [About us](https://localhost/eVivlio/public/about.php)
 * [Contact us](https://localhost/eVivlio/public/contact.php)
