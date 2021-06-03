@@ -56,7 +56,8 @@
   </tr>
  </table>
 
-In the Book Page, the following details are displayed: 
+
+### In the Book Page, the following details are displayed: 
 
 * Book Cover Image 
 * Book title 
