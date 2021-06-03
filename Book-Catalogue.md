@@ -2,6 +2,7 @@
      <img alt="eVivilo" src="https://github.com/widifadi/eVivlio/blob/develop/assets/img/wiki/book%20catalogue.png"></a>
 
 ### [Book Categories](https://localhost/eVivlio/public/catalog.php?p=all_books)
+### The book categories include: 
 <table>
   <tr>
      <td>Business</td>
@@ -54,3 +55,12 @@
     </td>
   </tr>
  </table>
+In the Book Page, the following details are displayed: 
+* Book Cover Image 
+* Book title 
+* Author 
+* Publisher 
+* Publishing Year 
+* Number of Pages
+* Book Rating 
+* Book Reviews
