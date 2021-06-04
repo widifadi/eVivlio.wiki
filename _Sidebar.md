@@ -13,6 +13,9 @@
 * [Science Fiction)](https://github.com/widifadi/eVivlio/blob/develop/assets/img/wiki/a_sciencefiction.PNG)
 * [Science & Technology](https://github.com/widifadi/eVivlio/blob/develop/assets/img/wiki/a_technology.PNG)
 * [Philosophy](https://github.com/widifadi/eVivlio/blob/develop/assets/img/wiki/a_philosophy.PNG)
+* Best seller
+* New release
+* Editor’s pick
 
 
 ### [Book Information](https://github.com/widifadi/eVivlio/wiki/Book-Information)
