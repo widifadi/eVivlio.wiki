@@ -20,6 +20,8 @@
 * Book Details
 * Book Reviews
 
+### [Database](https://github.com/widifadi/eVivlio/wiki/Database)
+
 
 ### [Register](https://localhost/eVivlio/public/signup_login.php)
 * Log in
