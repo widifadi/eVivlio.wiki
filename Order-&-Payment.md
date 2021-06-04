@@ -4,6 +4,7 @@
 **1. The customer selects a book and once the book is selected, it is placed into the cart.**
 
 **2. Once the book is selected, the following book details are shown in the Cart Page:  **
+
 * Book Cover 
 * Title 
 * Author 
