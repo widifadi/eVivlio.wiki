@@ -4,7 +4,7 @@
 ### [Getting Started](https://github.com/widifadi/eVivlio/wiki)
 
 
-### [Book Categories](https://localhost/eVivlio/public/catalog.php?p=all_books)
+### [Book Categories](https://github.com/widifadi/eVivlio/wiki/Book-Catalogue)
 * [Business](https://localhost/eVivlio/public/catalog.php?p=Business)
 * [Children's Collection](https://localhost/eVivlio/public/catalog.php?p=Children%20Collection)
 * [History](https://localhost/eVivlio/public/catalog.php?p=History)
