@@ -7,5 +7,11 @@
 * Book Summary
 <img alt="eVivilo" src="https://github.com/widifadi/eVivlio/blob/develop/assets/img/wiki/a_summary.PNG">
 
-* [Book Details](http://localhost/eVivlio/public/book_details.php?bookid=4#details)
-* [Book Reviews](http://localhost/eVivlio/public/book_details.php?bookid=4#reviews)
+
+* Book Details
+<img alt="eVivilo" src="https://github.com/widifadi/eVivlio/blob/develop/assets/img/wiki/a_details.PNG">
+
+
+* Book Reviews
+<img alt="eVivilo" src="https://github.com/widifadi/eVivlio/blob/develop/assets/img/wiki/a_bookreview.PNG">
+
