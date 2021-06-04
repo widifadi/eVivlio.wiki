@@ -22,6 +22,11 @@
 * [Book Reviews](http://localhost/eVivlio/public/book_details.php?bookid=4#reviews)
 
 
+### [Register](https://localhost/eVivlio/public/signup_login.php)
+* [Log in](https://localhost/eVivlio/public/signup_login.php)
+* [Sign up](https://localhost/eVivlio/public/signup_login.php#pills-signup)
+
+
 ### [My Page](https://localhost/eVivlio/public/my_page.php)
 * [Personal Details](https://localhost/eVivlio/public/my_page.php#personal_details)
 * [Check out](http://localhost/eVivlio/public/check_out.php)
