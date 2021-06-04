@@ -13,9 +13,13 @@
 * Publisher 
 
 **3. If there is at least one book in the Cart, the customer is provided an option to checkout.**
+
 **4. During the checkout process of a book, the customer can review and update personal details (Name, Address, Contact Number), and add comments/notes for shipping.**
+
 **5. For the payment, the customer will be redirected to a payment page.**
+
 **6. The order process of a hard copy order follows:**
+
 * Purchase Confirmation 
 * Payment Confirmation 
 * Despatch Confirmation 
