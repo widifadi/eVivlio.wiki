@@ -9,9 +9,11 @@
 
 
 * Book Details
+
 <img alt="eVivilo" src="https://github.com/widifadi/eVivlio/blob/develop/assets/img/wiki/a_details.PNG">
 
 
 * Book Reviews
+Users can rate and post reviews on books. 
 <img alt="eVivilo" src="https://github.com/widifadi/eVivlio/blob/develop/assets/img/wiki/a_bookreview.PNG">
 
