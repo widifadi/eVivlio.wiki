@@ -40,10 +40,10 @@
 
 
 ### [Help & Community](https://github.com/widifadi/eVivlio/wiki/Help-&-Community)
-* [About us](https://localhost/eVivlio/public/about.php)
-* [Contact us](https://localhost/eVivlio/public/contact.php)
-* [FAQ](https://localhost/eVivlio/public/contact.php#faq)
-* [Feedback](https://localhost/eVivlio/public/contact.php#feedback)
+* About us
+* Contact us
+* FAQ
+* Feedback
 
 
 
