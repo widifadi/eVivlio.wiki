@@ -11,21 +11,17 @@
      <td>Literature</td>
   </tr>
   <tr>
-    <td><a href="https://localhost/eVivlio/public/catalog.php?p=Business">
-     <img alt="Business" src="https://github.com/widifadi/eVivlio/blob/main/assets/img/category-images/brown-books.png"
-      width="150"height="150"></a>
+    <td><img alt="Business" src="https://github.com/widifadi/eVivlio/blob/main/assets/img/category-images/brown-books.png"
+      width="150"height="150">
     </td>
-    <td><a href="https://localhost/eVivlio/public/catalog.php?p=Children%20Collection">
-     <img alt="Children’s collection" src="https://github.com/widifadi/eVivlio/blob/main/assets/img/category-images/childrens-books.png" 
-      width="150" height="150"></a>
+    <td><img alt="Children’s collection" src="https://github.com/widifadi/eVivlio/blob/main/assets/img/category-images/childrens-books.png" 
+      width="150" height="150">
     </td>
-    <td><a href="https://localhost/eVivlio/public/catalog.php?p=History">
-     <img alt="History" src="https://github.com/widifadi/eVivlio/blob/main/assets/img/category-images/medieval.png" 
-         width="150" height="150"></a>
+    <td><img alt="History" src="https://github.com/widifadi/eVivlio/blob/main/assets/img/category-images/medieval.png" 
+         width="150" height="150">
     </td>
-    <td><a href="https://localhost/eVivlio/public/catalog.php?p=Literature">
-         <img alt="Literature" src="https://github.com/widifadi/eVivlio/blob/main/assets/img/category-images/open-book.png" 
-         width="150" height="150"></a>
+    <td><img alt="Literature" src="https://github.com/widifadi/eVivlio/blob/main/assets/img/category-images/open-book.png" 
+         width="150" height="150">
     </td>
   </tr>
  </table>
@@ -38,19 +34,16 @@
   </tr>
   <tr>
     <td><img alt="Novels" src="https://github.com/widifadi/eVivlio/blob/main/assets/img/category-images/coffee-mug.png"
-      width="150"height="150"></a>
+      width="150"height="150">
     </td>
-    <td><a href="https://localhost/eVivlio/public/catalog.php?p=Science%20Fiction">
-     <img alt="Science fiction" src="https://github.com/widifadi/eVivlio/blob/main/assets/img/category-images/science-fiction.png" 
-      width="150" height="150"></a>
+    <td><img alt="Science fiction" src="https://github.com/widifadi/eVivlio/blob/main/assets/img/category-images/science-fiction.png" 
+      width="150" height="150">
     </td>
-    <td><a href="https://localhost/eVivlio/public/catalog.php?p=Science%20and%20Technology">
-     <img alt="Science & Technology" src="https://github.com/widifadi/eVivlio/blob/main/assets/img/category-images/books-glasses.png" 
-      width="150" height="150"></a>
+    <td><img alt="Science & Technology" src="https://github.com/widifadi/eVivlio/blob/main/assets/img/category-images/books-glasses.png" 
+      width="150" height="150">
     </td>
-    <td><a href="https://localhost/eVivlio/public/catalog.php?p=Philosophy">
-     <img alt="Philosophy" src="https://github.com/widifadi/eVivlio/blob/main/assets/img/category-images/mystery.png" 
-      width="150" height="150"></a>
+    <td><img alt="Philosophy" src="https://github.com/widifadi/eVivlio/blob/main/assets/img/category-images/mystery.png" 
+      width="150" height="150">
     </td>
   </tr>
  </table>
