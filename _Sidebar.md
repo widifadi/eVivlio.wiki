@@ -25,17 +25,18 @@
 * Log in
 * Sign up
 
-### [Order & Payment](https://localhost/eVivlio/public/my_page.php)
-* Personal Details
+### [Order & Payment](https://github.com/widifadi/eVivlio/wiki/Order-&-Payment)
+
 * Check out
 * Payment process
 * Order confirmation
 * Print reciept
 
-### [My Page](https://github.com/widifadi/eVivlio/wiki/Order-&-Payment)
-* [Cart](http://localhost/eVivlio/public/cart.php)
-* [Wish List](https://localhost/eVivlio/public/my_page.php#wishlist)
-* [Order History](https://localhost/eVivlio/public/my_page.php#orders)
+### [My Page](https://github.com/widifadi/eVivlio/wiki/My-Page)
+* Personal Details
+* Cart
+* Wish List
+* Order History
 
 
 ### [Help & Community](https://github.com/widifadi/eVivlio/wiki/Help-&-Community)
