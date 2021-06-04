@@ -1,7 +1,8 @@
 <a href="http://localhost/eVivlio/public/cart.php">
      <img alt="eVivilo" src="https://github.com/widifadi/eVivlio/blob/develop/assets/img/wiki/Order.png"></a>
 
-1. **The customer selects a book and once the book is selected, it is placed into the cart. **
+**1. The customer selects a book and once the book is selected, it is placed into the cart.**
+
 Once the book is selected, the following book details are shown in the Cart Page:  
 * Book Cover 
 * Title 
