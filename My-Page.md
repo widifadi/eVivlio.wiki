@@ -2,8 +2,18 @@
      <img alt="eVivilo" src="https://github.com/widifadi/eVivlio/blob/develop/assets/img/wiki/My%20Page.png"></a>
 
 
-### [My Page](https://localhost/eVivlio/public/my_page.php)
-* [Personal Details](https://localhost/eVivlio/public/my_page.php#personal_details)
-* [Check out](http://localhost/eVivlio/public/check_out.php)
-* [Payment process](http://localhost/eVivlio/public/payment_process.php)
-* [order confirmation](http://localhost/eVivlio/public/order_confirmation.php)
+### [My Page](https://github.com/widifadi/eVivlio/wiki)
+* Personal Details
+<img alt="eVivilo" src="https://github.com/widifadi/eVivlio/blob/develop/assets/img/wiki/a_personaldetail.PNG">
+
+* Check out
+<img alt="eVivilo" src="https://github.com/widifadi/eVivlio/blob/develop/assets/img/wiki/a_checkout.PNG">
+
+* Payment process
+<img alt="eVivilo" src="https://github.com/widifadi/eVivlio/blob/develop/assets/img/wiki/a_paymentprocess.PNG">
+
+* Order confirmation
+<https://github.com/widifadi/eVivlio/blob/develop/assets/img/wiki/a_orderconfirmation2.PNG">
+
+* Print reciept
+<img alt="eVivilo" src="https://github.com/widifadi/eVivlio/blob/develop/assets/img/wiki/a_print.PNG">
