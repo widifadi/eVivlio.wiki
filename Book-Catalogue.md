@@ -37,8 +37,7 @@
      <td>Philosophy</td>
   </tr>
   <tr>
-    <td><a href="https://localhost/eVivlio/public/catalog.php?p=Novels">
-     <img alt="Novels" src="https://github.com/widifadi/eVivlio/blob/main/assets/img/category-images/coffee-mug.png"
+    <td><img alt="Novels" src="https://github.com/widifadi/eVivlio/blob/main/assets/img/category-images/coffee-mug.png"
       width="150"height="150"></a>
     </td>
     <td><a href="https://localhost/eVivlio/public/catalog.php?p=Science%20Fiction">
