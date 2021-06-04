@@ -11,7 +11,7 @@ The customer can only add books to the cart after logging into the website.
 
 The customer can purchase books by selecting them and adding them to the cart. They can also modify the cart content by updating the number of books to purchase and removing the books. 
 
-* Cart <img alt="eVivilo" src="https://github.com/widifadi/eVivlio/blob/develop/assets/img/wiki/a_cart.PNG">
+* Cart <img alt="eVivilo" src="https://github.com/widifadi/eVivlio/blob/develop/assets/img/wiki/a_cart2.PNG">
 * Wish List
 
 The customer can add books to the wish list after logging into the website. 
