@@ -22,9 +22,8 @@
 
 
 ### [Register](https://localhost/eVivlio/public/signup_login.php)
-* [Log in](https://localhost/eVivlio/public/signup_login.php)
-* [Sign up](https://localhost/eVivlio/public/signup_login.php#pills-signup)
-
+* Log in
+* Sign up
 
 ### [My Page](https://localhost/eVivlio/public/my_page.php)
 * [Personal Details](https://localhost/eVivlio/public/my_page.php#personal_details)
