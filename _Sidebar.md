@@ -26,10 +26,11 @@
 * Sign up
 
 ### [My Page](https://localhost/eVivlio/public/my_page.php)
-* [Personal Details](https://localhost/eVivlio/public/my_page.php#personal_details)
-* [Check out](http://localhost/eVivlio/public/check_out.php)
-* [Payment process](http://localhost/eVivlio/public/payment_process.php)
-* [order confirmation](http://localhost/eVivlio/public/order_confirmation.php)
+* Personal Details
+* Check out
+* Payment process
+* Order confirmation
+* Print reciept
 
 ### [Order & Payment](https://github.com/widifadi/eVivlio/wiki/Order-&-Payment)
 * [Cart](http://localhost/eVivlio/public/cart.php)
