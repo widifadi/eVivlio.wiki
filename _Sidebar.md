@@ -9,7 +9,7 @@
 * [Children's Collection](https://localhost/eVivlio/public/catalog.php?p=Children%20Collection)
 * [History](https://localhost/eVivlio/public/catalog.php?p=History)
 * [Literature](https://localhost/eVivlio/public/catalog.php?p=Literature)
-* [Novels](https://localhost/eVivlio/public/catalog.php?p=Novels)
+* [Novels](https://github.com/widifadi/eVivlio/blob/develop/assets/img/wiki/a_novels.PNG)
 * [Science Fiction)](https://localhost/eVivlio/public/catalog.php?p=Science%20Fiction)
 * [Science & Technology](https://localhost/eVivlio/public/catalog.php?p=Science%20and%20Technology)
 * [Philosophy](https://localhost/eVivlio/public/catalog.php?p=Philosophy)
