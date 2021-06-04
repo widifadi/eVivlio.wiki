@@ -9,7 +9,7 @@
 
 
 * Book Details
-<img alt="eVivilo" src="https://github.com/widifadi/eVivlio/blob/develop/assets/img/wiki/a_details.PNG">
+<img alt="eVivilo" src="https://github.com/widifadi/eVivlio/blob/develop/assets/img/wiki/a_signup.PNG">
 
 
 * Book Reviews
