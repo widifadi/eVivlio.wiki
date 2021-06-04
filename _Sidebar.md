@@ -2,7 +2,6 @@
      <img alt="eVivilo" src="https://github.com/widifadi/eVivlio/blob/develop/assets/img/wiki/adli-wahid-lPX7ajvDA14-unsplash.jpg"></a>
 
 ### [Getting Started](https://github.com/widifadi/eVivlio/wiki)
-* [Home Page](https://localhost/eVivlio/public/index.php)
 
 
 ### [Book Categories](https://localhost/eVivlio/public/catalog.php?p=all_books)
