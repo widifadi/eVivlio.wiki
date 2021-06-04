@@ -16,9 +16,9 @@
 
 
 ### [Book Information](https://github.com/widifadi/eVivlio/wiki/Book-Information)
-* [Book Summary](http://localhost/eVivlio/public/book_details.php?bookid=4#summary)
-* [Book Details](http://localhost/eVivlio/public/book_details.php?bookid=4#details)
-* [Book Reviews](http://localhost/eVivlio/public/book_details.php?bookid=4#reviews)
+* Book Summary
+* Book Details
+* Book Reviews
 
 
 ### [Register](https://localhost/eVivlio/public/signup_login.php)
