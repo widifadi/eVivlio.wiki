@@ -49,6 +49,10 @@
  </table>
 
 
+### In the book catalogue page, the follwing items are displayed: 
+
+<img alt="Business" src="https://github.com/widifadi/eVivlio/blob/develop/assets/img/wiki/a_catalouge.PNG">
+
 ### In the Book Page, the following details are displayed: 
 
 * Book Cover Image 
