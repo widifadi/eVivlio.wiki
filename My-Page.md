@@ -3,13 +3,13 @@
 
 
 In the user page (Personal Page), Updating the personal information and the purchase history are available. 
-* Personal Deatils <img alt="eVivilo" src="https://github.com/widifadi/eVivlio/blob/develop/assets/img/wiki/a_personaldetail.PNG">
+Personal Deatils <img alt="eVivilo" src="https://github.com/widifadi/eVivlio/blob/develop/assets/img/wiki/a_personaldetail.PNG">
 
-* The customer can view and browse the Home Page, Book Catalogue, Personal Page and Cart. 
+The customer can view and browse the Home Page, Book Catalogue, Personal Page and Cart. 
 
-* The customer can only add books to the cart after logging into the website. 
+The customer can only add books to the cart after logging into the website. 
 
-* The customer can purchase books by selecting them and adding them to the cart. They can also modify the cart content by updating the number of books to purchase and removing the books. 
+The customer can purchase books by selecting them and adding them to the cart. They can also modify the cart content by updating the number of books to purchase and removing the books. 
 
 * Cart <img alt="eVivilo" src="https://github.com/widifadi/eVivlio/blob/develop/assets/img/wiki/a_cart.PNG">
 * Wish List
