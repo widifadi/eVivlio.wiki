@@ -51,7 +51,13 @@
 
 ### In the book catalogue page, the follwing items are displayed: 
 
-<img alt="Business" src="https://github.com/widifadi/eVivlio/blob/develop/assets/img/wiki/a_catalouge.PNG">
+<img alt="Book_Catalogue" src="https://github.com/widifadi/eVivlio/blob/develop/assets/img/wiki/a_catalouge.PNG">
+
+
+### For each category, one separate page is defined. For example, you can see the Novel page here.
+
+<img alt="Novel" src="https://github.com/widifadi/eVivlio/blob/develop/assets/img/wiki/a_novels.PNG">
+
 
 ### In the Book Page, the following details are displayed: 
 
