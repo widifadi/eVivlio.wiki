@@ -2,7 +2,7 @@
      <img alt="eVivilo" src="https://github.com/widifadi/eVivlio/blob/develop/assets/img/wiki/book%20catalogue.png"></a>
 
 
-### The book [categories](https://github.com/widifadi/eVivlio/wiki/Book-Catalogue) include: 
+### The book categories include: 
 <table>
   <tr>
      <td>Business</td>
