@@ -69,3 +69,16 @@
 * Number of Pages
 * Book Rating 
 * Book Reviews
+
+A Features section will be available, to feature new arrivals, best sellers, editor’s pick, etc. 
+* Best sellers
+
+<img alt="Book_Catalogue" src="https://github.com/widifadi/eVivlio/blob/develop/assets/img/wiki/a_bestseller.PNG">
+
+* New release
+
+<img alt="Book_Catalogue" src="https://github.com/widifadi/eVivlio/blob/develop/assets/img/wiki/a_newrelease.PNG">
+
+* Editor’s pick
+
+<img alt="Book_Catalogue" src="https://github.com/widifadi/eVivlio/blob/develop/assets/img/wiki/a_editorspick.PNG">
